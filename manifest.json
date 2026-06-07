@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Simple Site Blocker",
+  "version": "1.0.0",
+  "description": "Lightweight website blocker using Brave's native blocking engine. No proxy, no per-request scripts.",
+  "permissions": ["declarativeNetRequest", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Site Blocker"
+  }
+}
